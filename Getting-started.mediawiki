@@ -1,0 +1,7 @@
+Things you need to do:
+
+== Sign up for GitHub ==
+
+Pretty much every programmer now has a GitHub account. The term 'git' is type of system for storing and managing source code. We will be sharing the code in the Neo repository, so you will need to have a GitHub account yourself.
+
+Go to https://github.com/ nd
